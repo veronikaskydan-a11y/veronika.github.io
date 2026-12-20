@@ -76,7 +76,7 @@ function checkGameResult(currentPlayer, completedRooms, totalRooms) {
 
   if (currentPlayer.health <= 0 || !currentPlayer.isAlive) {
     console.log("Поразка! Ваш персонаж не зміг завершити пригоду.");
-  } else if (completedRooms === totalRooms && isGameRunning) {
+  } else if (completedRooms === totalRooms) {
     console.log("Вітаємо! Ви пройшли всі кімнати та перемогли!");
   } else {
     console.log("Гру завершено. Не всі кімнати пройдено.");
