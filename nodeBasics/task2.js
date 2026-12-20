@@ -1,6 +1,6 @@
 // Task 2: Numbers and booleans
 
-let personAge = 20;
+let personAge = 18;
 let isAdult = personAge >= 18;
 
 console.log("Age:", personAge);
