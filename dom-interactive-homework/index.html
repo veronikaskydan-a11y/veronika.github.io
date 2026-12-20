@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Інтерактивна сторінка</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <header class="page-header">
+      <p class="eyebrow">Лабораторна робота · JavaScript</p>
+      <h1>Інтерактивна вебсторінка</h1>
+      <p class="subtitle">Досліджуємо DOM та обробку подій на практиці.</p>
+    </header>
+    <section class="card" aria-labelledby="text-title">
+      <span class="section-number">01</span>
+      <h2 id="text-title">Динамічна зміна тексту</h2>
+      <p id="dynamic-heading">Привіт! Натисни кнопку, щоб змінити цей заголовок.</p>
+      <button id="change-text-button" type="button">Змінити текст</button>
+    </section>
+    <section class="card" aria-labelledby="greeting-title">
+      <span class="section-number">02</span>
+      <h2 id="greeting-title">Привітання користувача</h2>
+      <label for="name-input">Введи своє ім’я</label>
+      <input id="name-input" type="text" placeholder="Наприклад, Олена" autocomplete="given-name">
+      <div class="button-row">
+        <button id="greet-button" type="button">Привітатися</button>
+        <button id="clear-button" class="secondary-button" type="button">Очистити</button>
+      </div>
+      <p id="greeting-result" class="result" aria-live="polite"></p>
+    </section>
+    <footer>Усі зміни виконуються без перезавантаження сторінки.</footer>
+  </main>
+</body>
+</html>
